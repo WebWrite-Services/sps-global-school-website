@@ -36,6 +36,13 @@ export default function AdministratorsPage() {
       image: LEADERSHIP.principal.image,
       desc: "Guiding the academic faculty, CBSE curriculum adherence, disciplinary standards, and individualized student enrichment programs.",
       messageLink: "/principals-message"
+    },
+    {
+      name: "Rahul Pratap Singh",
+      role: "Assistant Manager",
+      image: "/images/leadership/assistant-manager-rahul-pratap-singh.jpg",
+      desc: "Supporting institutional management, coordinating administrative functions, and ensuring smooth day-to-day operations across all departments.",
+      messageLink: null
     }
   ];
 
@@ -62,7 +69,7 @@ export default function AdministratorsPage() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {admins.map((adm) => (
               <div
                 key={adm.name}
@@ -97,13 +104,20 @@ export default function AdministratorsPage() {
 
                 <div className="p-6 pt-0">
                   <div className="pt-4 border-t border-gray-100">
-                    <Link
-                      href={adm.messageLink}
-                      className="inline-flex items-center gap-1.5 text-xs font-bold text-[#A50026] hover:text-[#85001F] transition-colors"
-                    >
-                      <span>Read Official Message</span>
-                      <ArrowRight className="w-3.5 h-3.5 text-[#FFC52E]" />
-                    </Link>
+                    {adm.messageLink ? (
+                      <Link
+                        href={adm.messageLink}
+                        className="inline-flex items-center gap-1.5 text-xs font-bold text-[#A50026] hover:text-[#85001F] transition-colors"
+                      >
+                        <span>Read Official Message</span>
+                        <ArrowRight className="w-3.5 h-3.5 text-[#FFC52E]" />
+                      </Link>
+                    ) : (
+                      <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#626262]">
+                        <Shield className="w-3.5 h-3.5 text-[#A50026]" />
+                        SPS Global School
+                      </span>
+                    )}
                   </div>
                 </div>
               </div>
