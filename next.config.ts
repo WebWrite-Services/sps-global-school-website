@@ -7,6 +7,8 @@ const nextConfig: NextConfig = {
   partialPrefetching: true,
   experimental: {
     optimizePackageImports: ["lucide-react", "date-fns"],
+    cpus: 2,
+    webpackMemoryOptimizations: true,
   },
   images: {
     formats: ["image/avif", "image/webp"],
