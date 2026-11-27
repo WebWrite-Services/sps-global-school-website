@@ -4,7 +4,7 @@ import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { ChevronDown, Menu, Sparkles } from "lucide-react";
+import { ChevronDown, Menu } from "lucide-react";
 import { MAIN_NAV } from "@/data/navigation";
 import MobileNavigation from "./MobileNavigation";
 
@@ -123,10 +123,9 @@ export default function SiteHeader() {
             <div className="flex items-center gap-2 shrink-0">
               {/* Enquire Now — always visible */}
               <Link
-                href="/admission-form-2026-27"
+                href="/admission-form-2027-28"
                 className="inline-flex items-center gap-1.5 bg-[#A50026] hover:bg-[#85001F] text-white font-bold text-xs sm:text-sm px-3.5 sm:px-4 py-2 sm:py-2.5 rounded-full shadow-sm hover:shadow-md transition-all group whitespace-nowrap cursor-pointer"
               >
-                <Sparkles className="w-3.5 h-3.5 text-[#FFC52E] group-hover:rotate-12 transition-transform shrink-0" />
                 <span>Enquire Now</span>
               </Link>
 

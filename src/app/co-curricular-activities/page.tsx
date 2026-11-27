@@ -1,7 +1,7 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { Trophy, Palette, Music, Flag, Sparkles, ArrowRight, CheckCircle2 } from "lucide-react";
+import { Trophy, Palette, Music, Flag,  ArrowRight, CheckCircle2 } from "lucide-react";
 import PageHero from "@/components/ui/PageHero";
 import AdmissionCTASection from "@/components/home/AdmissionCTASection";
 import { generateSchoolMetadata } from "@/lib/seo";

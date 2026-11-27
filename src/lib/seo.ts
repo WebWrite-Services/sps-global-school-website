@@ -25,7 +25,7 @@ export function generateSchoolMetadata({
       "Best School in Jaswantnagar",
       "CBSE School Etawah",
       "Top School Jaswantnagar Etawah",
-      "SPS Global School admission 2026-27",
+      "SPS Global School admission 2027-28",
       "English medium school Jaswantnagar",
       ...keywords
     ],

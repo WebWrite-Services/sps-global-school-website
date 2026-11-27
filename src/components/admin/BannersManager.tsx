@@ -213,7 +213,7 @@ export default function BannersManager({ initialBanners, uploadedBy }: Props) {
           <h3 className="font-bold text-[#242424] mb-4">{editBanner ? 'Edit Banner' : 'New Banner'}</h3>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
             <Field label="Internal Name *" field="internal_name" placeholder="e.g. Admission 2026 Campaign" />
-            <Field label="Heading *" field="heading" placeholder="e.g. Admissions Open 2026–27" />
+            <Field label="Heading *" field="heading" placeholder="e.g. Admissions Open 2027–28" />
             <div className="sm:col-span-2">
               <label className="text-xs font-semibold text-[#626262] mb-1 block">Description</label>
               <textarea
@@ -223,7 +223,7 @@ export default function BannersManager({ initialBanners, uploadedBy }: Props) {
               />
             </div>
             <Field label="Primary Button Text" field="primary_button_text" placeholder="Enquire Now" />
-            <Field label="Primary Button URL" field="primary_button_url" placeholder="/admission-form-2026-27" />
+            <Field label="Primary Button URL" field="primary_button_url" placeholder="/admission-form-2027-28" />
             <Field label="Secondary Button Text" field="secondary_button_text" placeholder="Learn More" />
             <Field label="Secondary Button URL" field="secondary_button_url" placeholder="/about-us" />
             <Field label="Start Date & Time" field="starts_at" type="datetime-local" />

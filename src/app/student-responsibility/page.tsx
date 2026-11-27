@@ -1,5 +1,5 @@
 import React from "react";
-import { ShieldCheck, BookOpen, Clock, Heart, Users, Sparkles } from "lucide-react";
+import { ShieldCheck, BookOpen, Clock, Heart, Users } from "lucide-react";
 import PageHero from "@/components/ui/PageHero";
 import AdmissionCTASection from "@/components/home/AdmissionCTASection";
 import { generateSchoolMetadata } from "@/lib/seo";
@@ -36,7 +36,7 @@ export default function StudentResponsibilityPage() {
     {
       title: "Cleanliness & Proper Uniform",
       desc: "Wear the prescribed neat, ironed seasonal uniform with polished shoes and school badge daily. Keep classrooms and campus grounds clean.",
-      icon: <Sparkles className="w-5 h-5 text-[#A50026]" />
+      icon: <ShieldCheck className="w-5 h-5 text-[#A50026]" />
     },
     {
       title: "Peer Collaboration & Team Spirit",

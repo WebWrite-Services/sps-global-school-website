@@ -1,6 +1,6 @@
 import React from "react";
 import Link from "next/link";
-import { Sparkles, CheckCircle2, FileText, ArrowRight, Phone, Download } from "lucide-react";
+import { CheckCircle2, FileText, ArrowRight, Phone, Download } from "lucide-react";
 import PageHero from "@/components/ui/PageHero";
 import AdmissionEnquiryForm from "@/components/forms/AdmissionEnquiryForm";
 import AdmissionStepsSection from "@/components/home/AdmissionStepsSection";
@@ -9,20 +9,20 @@ import { generateSchoolMetadata } from "@/lib/seo";
 import { REQUIRED_DOCUMENTS, SCHOOL_INFO, FAQS } from "@/data/school";
 
 export const metadata = generateSchoolMetadata({
-  title: "Admission Form 2026-27",
+  title: "Admission Form 2027-28",
   description:
-    "Apply for admission for Academic Session 2026-27 at SPS Global School, Jaswantnagar, Etawah. Play Group to Classes IX & XI. Online registration and counselling enquiries.",
-  path: "/admission-form-2026-27"
+    "Apply for admission for Academic Session 2027-28 at SPS Global School, Jaswantnagar, Etawah. Play Group to Classes IX & XI. Online registration and counselling enquiries.",
+  path: "/admission-form-2027-28"
 });
 
 export default function AdmissionFormPage() {
   return (
     <>
       <PageHero
-        badge="Academic Session 2026–27"
+        badge="Academic Session 2027–28"
         title="Registration &amp; Admission Form"
         subtitle="Admissions open for Play Group / Nursery to Classes IX &amp; XI at SPS Global School, Jaswantnagar."
-        breadcrumbs={[{ label: "Admission Form 2026-27" }]}
+        breadcrumbs={[{ label: "Admission Form 2027-28" }]}
       />
 
       {/* 6 Steps Flow */}
@@ -37,7 +37,7 @@ export default function AdmissionFormPage() {
               <div className="bg-[#FFF7F8] p-6 sm:p-8 rounded-3xl border border-[#FCE5E9] space-y-5">
                 <div>
                   <span className="text-xs font-bold text-[#A50026] uppercase tracking-wider block">
-                    Session 2026–2027
+                    Session 2027–2028
                   </span>
                   <h3 className="text-xl font-extrabold text-[#242424] mt-1">
                     Admission Guidelines

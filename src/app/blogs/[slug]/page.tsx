@@ -7,6 +7,7 @@ import PageHero from "@/components/ui/PageHero";
 import AdmissionCTASection from "@/components/home/AdmissionCTASection";
 import { generateSchoolMetadata } from "@/lib/seo";
 import { createClient } from "@/lib/supabase/server";
+import { BLOG_POSTS, type BlogFaq } from "@/data/blogs";
 
 export const instant = false;
 
@@ -42,6 +43,7 @@ interface PostView {
   image: string | null;
   excerptHtml: string | null;
   contentHtml: string | null;
+  faqs?: BlogFaq[];
   related: RelatedCard[];
 }
 
@@ -112,37 +114,135 @@ async function getSupabaseView(slug: string): Promise<PostView | null> {
   };
 }
 
+function getStaticView(slug: string): PostView | null {
+  const post = BLOG_POSTS.find((p) => p.slug === slug);
+  if (!post) return null;
+
+  const contentHtml =
+    post.contentHtml ||
+    post.content.map((p) => `<p>${escapeHtml(p)}</p>`).join("\n");
+
+  const related: RelatedCard[] = BLOG_POSTS.filter((p) => p.slug !== slug)
+    .slice(0, 2)
+    .map((p) => ({
+      slug: p.slug,
+      title: escapeHtml(p.title),
+      category: p.category,
+      excerptHtml: escapeHtml(p.excerpt),
+      image: p.featuredImage
+    }));
+
+  return {
+    title: escapeHtml(post.title),
+    category: post.category,
+    date: post.date,
+    author: post.author ?? "SPS Global School",
+    image: post.featuredImage,
+    excerptHtml: escapeHtml(post.excerpt),
+    contentHtml,
+    faqs: post.faqs,
+    related
+  };
+}
+
 export async function generateMetadata({ params }: BlogPostPageProps) {
   const { slug } = await params;
 
-  const supabase = await createClient();
-  const { data: post } = await supabase
-    .from("blogs")
-    .select("title, excerpt")
-    .eq("slug", slug)
-    .eq("status", "published")
-    .single();
+  try {
+    const supabase = await createClient();
+    const { data: post } = await supabase
+      .from("blogs")
+      .select("title, excerpt")
+      .eq("slug", slug)
+      .eq("status", "published")
+      .single();
 
-  if (!post) return { title: "Blog Not Found" };
+    if (post) {
+      return generateSchoolMetadata({
+        title: post.title,
+        description: post.excerpt,
+        path: `/blogs/${slug}`
+      });
+    }
+  } catch {
+    // Fall back to static blog metadata below
+  }
+
+  const staticPost = BLOG_POSTS.find((p) => p.slug === slug);
+  if (!staticPost) return { title: "Blog Not Found" };
 
   return generateSchoolMetadata({
-    title: post.title,
-    description: post.excerpt,
-    path: `/blogs/${slug}`
+    title: staticPost.metaTitle || staticPost.title,
+    description: staticPost.metaDescription || staticPost.excerpt,
+    path: `/blogs/${slug}`,
+    keywords: staticPost.keywords
   });
 }
 
 export default async function BlogPostPage({ params }: BlogPostPageProps) {
   const { slug } = await params;
 
-  const view = await getSupabaseView(slug);
+  let view: PostView | null = null;
+  try {
+    view = await getSupabaseView(slug);
+  } catch {
+    view = null;
+  }
+
+  if (!view) {
+    view = getStaticView(slug);
+  }
 
   if (!view) {
     notFound();
   }
 
+  const articleSchema = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: stripHtml(view.title),
+    description: stripHtml(view.excerptHtml),
+    image: view.image ? `https://spsglobalschool.com${view.image}` : undefined,
+    author: {
+      "@type": "Organization",
+      name: view.author || "SPS Global School"
+    },
+    publisher: {
+      "@type": "EducationalOrganization",
+      name: "SPS Global School, Jaswantnagar, Etawah",
+      url: "https://spsglobalschool.com"
+    },
+    mainEntityOfPage: `https://spsglobalschool.com/blogs/${slug}`
+  };
+
+  const faqSchema =
+    view.faqs && view.faqs.length > 0
+      ? {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: view.faqs.map((faq) => ({
+            "@type": "Question",
+            name: faq.question,
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: faq.answer
+            }
+          }))
+        }
+      : null;
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
+      />
+      {faqSchema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        />
+      )}
       <PageHero
         badge={view.category || "Blog"}
         title={stripHtml(view.title)}
@@ -205,6 +305,29 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             />
           )}
 
+          {view.faqs && view.faqs.length > 0 && (
+            <section className="pt-8 border-t border-gray-100 space-y-4">
+              <h2 className="text-xl font-extrabold text-[#242424]">
+                Frequently Asked Questions
+              </h2>
+              <div className="space-y-3">
+                {view.faqs.map((faq) => (
+                  <div
+                    key={faq.question}
+                    className="rounded-2xl border border-[#FCE5E9] bg-[#FFF7F8] p-5 space-y-1.5"
+                  >
+                    <h3 className="font-bold text-sm sm:text-base text-[#242424]">
+                      {faq.question}
+                    </h3>
+                    <p className="text-xs sm:text-sm text-[#626262] leading-relaxed">
+                      {faq.answer}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </section>
+          )}
+
           <div className="pt-8 border-t border-gray-100 flex items-center justify-between">
             <Link
               href="/blogs"
@@ -215,7 +338,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             </Link>
 
             <Link
-              href="/admission-form-2026-27"
+              href="/admission-form-2027-28"
               className="inline-flex items-center gap-2 bg-[#A50026] text-white px-4 py-2 rounded-full text-xs font-bold hover:bg-[#85001F] transition-colors"
             >
               <span>Apply for Admission</span>

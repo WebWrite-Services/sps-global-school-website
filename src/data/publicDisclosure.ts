@@ -50,7 +50,7 @@ export const MANDATORY_PUBLIC_DISCLOSURE = {
     },
     {
       sNo: 6,
-      title: "COPY OF ANNUAL FEE STRUCTURE OF THE SCHOOL (SESSION 2026-27)",
+      title: "COPY OF ANNUAL FEE STRUCTURE OF THE SCHOOL (SESSION 2027-28)",
       fileUrl: "/documents/fee-structure-2026-27.pdf"
     },
     {

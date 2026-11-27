@@ -10,7 +10,7 @@ import { LEADERSHIP } from "@/data/school";
 export const metadata = generateSchoolMetadata({
   title: "Manager's Message",
   description:
-    "Official message from Shri Ashutosh Yadav (Tonu Yadav), Manager of SPS Global School, Jaswantnagar, Etawah.",
+    "Official message from Mr. Ashutosh Yadav (Tonu Yadav), Manager of SPS Global School, Jaswantnagar, Etawah.",
   path: "/managers-message"
 });
 
@@ -22,7 +22,7 @@ export default function ManagersMessagePage() {
       <PageHero
         badge="Institutional Guidance"
         title="Manager's Message"
-        subtitle="Address by Shri Ashutosh Yadav (Tonu Yadav), Manager, SPS Global School."
+        subtitle="Address by Mr. Ashutosh Yadav (Tonu Yadav), Manager, SPS Global School."
         breadcrumbs={[
           { label: "About Us", href: "/about-us" },
           { label: "Manager's Message" }

@@ -1,6 +1,6 @@
 import React from "react";
 import Link from "next/link";
-import { ArrowRight, PhoneCall, Sparkles, GraduationCap } from "lucide-react";
+import { ArrowRight, PhoneCall, GraduationCap } from "lucide-react";
 import Button from "@/components/ui/Button";
 import { SCHOOL_INFO } from "@/data/school";
 
@@ -13,8 +13,7 @@ export default function AdmissionCTASection() {
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 space-y-6">
         <div className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#A50026] text-white text-xs font-bold uppercase tracking-wider shadow-xs">
-          <Sparkles className="w-3.5 h-3.5 text-[#FFC52E]" />
-          <span>New Session 2026–2027</span>
+          <span>New Session 2027–2028</span>
         </div>
 
         <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-[#242424] tracking-tight leading-tight">
@@ -27,7 +26,7 @@ export default function AdmissionCTASection() {
 
         {/* Buttons */}
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-2">
-          <Button href="/admission-form-2026-27" variant="primary" size="lg">
+          <Button href="/admission-form-2027-28" variant="primary" size="lg">
             <GraduationCap className="w-5 h-5 text-[#FFC52E]" />
             <span>Apply for Admission</span>
           </Button>

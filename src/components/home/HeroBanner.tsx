@@ -31,9 +31,9 @@ interface Props {
 }
 
 export default function HeroBanner({ slides }: Props) {
-  const [activeSlides, setActiveSlides] = useState<BannerSlide[]>([]);
+  const [activeSlides, setActiveSlides] = useState<BannerSlide[]>(slides ?? []);
   const isMobile = useIsMobile();
-  const supabase = createClient();
+  const [supabase] = useState(() => createClient());
   const [current, setCurrent] = useState(0);
   const [isAnimating, setIsAnimating] = useState(false);
 

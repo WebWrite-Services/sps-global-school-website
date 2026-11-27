@@ -10,7 +10,7 @@ import { LEADERSHIP } from "@/data/school";
 export const metadata = generateSchoolMetadata({
   title: "Director's Message",
   description:
-    "Read the official address from Shri Vishwanath Pratap Singh Yadav (Sonu Yadav), Director of SPS Global School, Jaswantnagar, Etawah.",
+    "Read the official address from Mr. Vishwanath Pratap Singh Yadav (Sonu Yadav), Director of SPS Global School, Jaswantnagar, Etawah.",
   path: "/directors-message"
 });
 
@@ -22,7 +22,7 @@ export default function DirectorsMessagePage() {
       <PageHero
         badge="Executive Vision"
         title="Director's Message"
-        subtitle="Address by Shri Vishwanath Pratap Singh Yadav (Sonu Yadav), Director, SPS Global School."
+        subtitle="Address by Mr. Vishwanath Pratap Singh Yadav (Sonu Yadav), Director, SPS Global School."
         breadcrumbs={[
           { label: "About Us", href: "/about-us" },
           { label: "Director's Message" }

@@ -1,5 +1,4 @@
 import React from "react";
-import { Sparkles } from "lucide-react";
 
 interface SectionHeadingProps {
   badge?: string;
@@ -29,7 +28,6 @@ export default function SectionHeading({
             ? "bg-[#A50026] text-[#FFC52E]"
             : "bg-[#FCE5E9] text-[#A50026] border border-[#A50026]/20"
         }`}>
-          <Sparkles className="w-3.5 h-3.5 text-[#FFC52E]" />
           <span>{badge}</span>
         </div>
       )}

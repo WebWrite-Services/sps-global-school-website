@@ -1,6 +1,6 @@
 import React from "react";
 import Image from "next/image";
-import { Flag, Sparkles, BookOpen, Globe2, Trophy, Heart } from "lucide-react";
+import { Flag, BookOpen, Globe2, Trophy, Heart } from "lucide-react";
 import PageHero from "@/components/ui/PageHero";
 import AdmissionCTASection from "@/components/home/AdmissionCTASection";
 import { generateSchoolMetadata } from "@/lib/seo";
@@ -27,7 +27,7 @@ export default function SchoolAssemblyPage() {
     {
       title: "3. Thought of the Day",
       desc: "A designated student recites a carefully chosen philosophical or motivational quotation followed by a one-line reflection on its practical relevance.",
-      icon: <Sparkles className="w-5 h-5 text-[#A50026]" />
+      icon: <BookOpen className="w-5 h-5 text-[#A50026]" />
     },
     {
       title: "4. Four-Pillar Daily News Briefing",

@@ -1,6 +1,6 @@
 import React from "react";
 import Link from "next/link";
-import { Phone, Mail, MapPin, Sparkles, Briefcase } from "lucide-react";
+import { Phone, Mail, MapPin, Briefcase } from "lucide-react";
 import { SCHOOL_INFO } from "@/data/school";
 
 export default function AnnouncementBar() {
@@ -10,8 +10,7 @@ export default function AnnouncementBar() {
         {/* Left: Admissions Announcement Badge */}
         <div className="flex items-center gap-2 text-center md:text-left flex-wrap justify-center">
           <span className="inline-flex items-center gap-1.5 bg-[#FFC52E] text-[#242424] font-bold px-2.5 py-0.5 rounded-full text-[11px] uppercase tracking-wider animate-pulse">
-            <Sparkles className="w-3 h-3 text-[#A50026]" />
-            Admissions 2026–27 Open
+            Admissions 2027–28 Open
           </span>
           <span className="hidden sm:inline text-white/90 font-medium">
             Play Group to Classes IX &amp; XI | CBSE Affiliation No. 2134255

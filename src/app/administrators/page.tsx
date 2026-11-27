@@ -38,7 +38,7 @@ export default function AdministratorsPage() {
       messageLink: "/principals-message"
     },
     {
-      name: "Rahul Pratap Singh",
+      name: "Mr. Rahul Pratap Singh",
       role: "Assistant Manager",
       image: "/images/leadership/assistant-manager-rahul-pratap-singh.jpg",
       desc: "Supporting institutional management, coordinating administrative functions, and ensuring smooth day-to-day operations across all departments.",

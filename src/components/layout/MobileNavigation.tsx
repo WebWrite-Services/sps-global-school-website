@@ -3,7 +3,7 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { ChevronDown, X, Phone, Mail, Sparkles } from "lucide-react";
+import { ChevronDown, X, Phone, Mail } from "lucide-react";
 import { MAIN_NAV } from "@/data/navigation";
 import { SCHOOL_INFO } from "@/data/school";
 
@@ -105,12 +105,11 @@ export default function MobileNavigation({ isOpen, onClose }: MobileNavigationPr
         {/* Bottom CTA block */}
         <div className="p-4 border-t border-gray-100 bg-[#FFF7F8] space-y-2.5">
           <Link
-            href="/admission-form-2026-27"
+            href="/admission-form-2027-28"
             onClick={onClose}
             className="w-full flex items-center justify-center gap-2 bg-[#A50026] hover:bg-[#85001F] text-white font-bold py-3 px-4 rounded-xl text-sm transition-colors shadow-md"
           >
-            <Sparkles className="w-4 h-4 text-[#FFC52E]" />
-            <span>Enquire Now (Session 2026–27)</span>
+            <span>Enquire Now (Session 2027–28)</span>
           </Link>
 
           <a

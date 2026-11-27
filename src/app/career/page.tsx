@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { Briefcase, Send, CheckCircle2, AlertCircle, Loader2, Sparkles, MapPin } from "lucide-react";
+import { Briefcase, Send, CheckCircle2, AlertCircle, Loader2, MapPin } from "lucide-react";
 import PageHero from "@/components/ui/PageHero";
 import AdmissionCTASection from "@/components/home/AdmissionCTASection";
 import { SCHOOL_INFO } from "@/data/school";
@@ -52,9 +52,27 @@ export default function CareerPage() {
     if (!formData.name.trim() || !formData.phone.trim()) return;
 
     setIsSubmitting(true);
-    await new Promise((r) => setTimeout(r, 1000));
-    setIsSubmitting(false);
-    setIsSuccess(true);
+    try {
+      const { createClient } = await import('@/lib/supabase/client');
+      const supabase = createClient();
+      const { error } = await supabase.from('career_applications').insert([{
+        name: formData.name.trim(),
+        email: formData.email.trim(),
+        phone: formData.phone.trim(),
+        position: formData.position,
+        qualification: formData.qualification.trim(),
+        experience: formData.experience,
+        resume_note: formData.resumeNote.trim(),
+        status: 'new',
+      }]);
+      if (error) throw error;
+      setIsSuccess(true);
+    } catch (err) {
+      console.error('Career form error:', err);
+      alert('Submission failed. Please email your resume directly to ' + SCHOOL_INFO.email);
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
@@ -74,7 +92,7 @@ export default function CareerPage() {
               Work With Us
             </span>
             <h2 className="text-2xl sm:text-3xl font-extrabold text-[#242424]">
-              Current Academic Openings (Session 2026–27)
+              Current Academic Openings (Session 2027–28)
             </h2>
             <p className="text-sm text-[#626262]">
               SPS Global School offers a supportive professional atmosphere, competitive compensation, teacher training workshops, and an inspiring community.
@@ -119,7 +137,6 @@ export default function CareerPage() {
           <div className="max-w-2xl mx-auto bg-white rounded-3xl p-6 sm:p-8 shadow-xl border border-gray-200 space-y-6">
             <div className="border-b border-gray-100 pb-4">
               <div className="flex items-center gap-1.5 text-xs font-bold text-[#A50026] uppercase tracking-wider">
-                <Sparkles className="w-4 h-4 text-[#FFC52E]" />
                 Direct Application
               </div>
               <h3 className="text-lg sm:text-xl font-extrabold text-[#242424] mt-1">

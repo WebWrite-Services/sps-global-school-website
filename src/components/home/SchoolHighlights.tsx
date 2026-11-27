@@ -1,12 +1,13 @@
 import React from "react";
-import { GraduationCap, ShieldCheck, Building2, Users2, Sparkles, LucideIcon } from "lucide-react";
+import { GraduationCap, ShieldCheck, Building2, Users2, Star, LucideIcon } from "lucide-react";
 import { SCHOOL_HIGHLIGHTS } from "@/data/school";
 
 const ICON_MAP: Record<string, LucideIcon> = {
   GraduationCap,
   ShieldCheck,
   Building2,
-  Users2
+  Users2,
+  Star
 };
 
 export default function SchoolHighlights() {
@@ -15,7 +16,7 @@ export default function SchoolHighlights() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {SCHOOL_HIGHLIGHTS.map((item, idx) => {
-            const Icon = ICON_MAP[item.icon] || Sparkles;
+            const Icon = ICON_MAP[item.icon] || Star;
 
             return (
               <div

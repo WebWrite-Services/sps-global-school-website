@@ -1,7 +1,7 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Sparkles } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import SectionHeading from "@/components/ui/SectionHeading";
 import { FACILITIES } from "@/data/facilities";
 
@@ -38,7 +38,6 @@ export default function InfrastructureGrid() {
                 {/* Golden diamond badge + Burgundy pill banner on image bottom-left */}
                 <div className="absolute bottom-3 left-3 right-3 flex items-center gap-2">
                   <div className="w-5 h-5 bg-[#FFC52E] rotate-45 flex items-center justify-center shrink-0 shadow-xs border border-white">
-                    <Sparkles className="w-2.5 h-2.5 text-[#A50026] -rotate-45" />
                   </div>
                   <div className="bg-[#A50026]/90 backdrop-blur-xs text-white text-[11px] font-bold px-3 py-1 rounded-full uppercase tracking-wider truncate border border-[#FFC52E]/30">
                     {facility.title}

@@ -1,16 +1,16 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { Download, AlertCircle, Sparkles, CheckCircle2, Phone, FileText } from "lucide-react";
+import { Download, AlertCircle, CheckCircle2, Phone, FileText } from "lucide-react";
 import PageHero from "@/components/ui/PageHero";
 import AdmissionCTASection from "@/components/home/AdmissionCTASection";
 import { generateSchoolMetadata } from "@/lib/seo";
 import { FEE_STRUCTURE_DATA, FEE_NOTES, SCHOOL_INFO } from "@/data/school";
 
 export const metadata = generateSchoolMetadata({
-  title: "Fee Structure (Session 2026-27)",
+  title: "Fee Structure (Session 2027-28)",
   description:
-    "Official CBSE school fee structure for Academic Session 2026-27 at SPS Global School, Jaswantnagar, Etawah. View class-wise tuition, admission fees, installments, and sibling concessions.",
+    "Official CBSE school fee structure for Academic Session 2027-28 at SPS Global School, Jaswantnagar, Etawah. View class-wise tuition, admission fees, installments, and sibling concessions.",
   path: "/fee-structure"
 });
 
@@ -18,7 +18,7 @@ export default function FeeStructurePage() {
   return (
     <>
       <PageHero
-        badge="Session 2026–27"
+        badge="Session 2027–28"
         title="School Fee Structure"
         subtitle="Transparent, affordable, and approved fee schedules for English Medium Senior Secondary Classes (Play to XII)."
         breadcrumbs={[
@@ -36,7 +36,7 @@ export default function FeeStructurePage() {
                 Approved by Management Committee
               </span>
               <h2 className="text-xl sm:text-2xl font-extrabold text-[#242424]">
-                Official Fee Schedule for Academic Session 2026–2027
+                Official Fee Schedule for Academic Session 2027–2028
               </h2>
               <p className="text-xs sm:text-sm text-[#626262]">
                 SPS Global School • Affiliated to CBSE New Delhi • NH-2 / NH-19 Kaist, Jaswantnagar, Etawah
@@ -130,7 +130,6 @@ export default function FeeStructurePage() {
           {/* Fee Policy & Notes */}
           <div className="bg-[#FAF7EE] border-2 border-[#E4D7A5] rounded-3xl p-6 sm:p-8 space-y-4">
             <h3 className="font-extrabold text-base sm:text-lg text-[#242424] flex items-center gap-2">
-              <Sparkles className="w-5 h-5 text-[#A50026]" />
               Important Fee Guidelines &amp; Sibling Concessions
             </h3>
 
@@ -153,7 +152,7 @@ export default function FeeStructurePage() {
           {/* Official Signatories & Campus Verification */}
           <div className="p-6 rounded-2xl bg-gray-50 border border-gray-200 grid grid-cols-1 md:grid-cols-3 gap-6 text-center text-xs text-gray-600">
             <div>
-              <p className="font-extrabold text-[#242424] text-sm">Mr. Bhaskar Sharma</p>
+              <p className="font-extrabold text-[#242424] text-sm">Dr. Bhaskar Sharma</p>
               <p className="text-[#A50026] font-semibold">Principal</p>
             </div>
             <div>

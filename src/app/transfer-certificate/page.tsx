@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import Image from "next/image";
-import { FileText, CheckCircle2, Phone, Search, AlertCircle, Download, Loader2, Info, Printer, X, Sparkles, ExternalLink } from "lucide-react";
+import { FileText, CheckCircle2, Phone, Search, AlertCircle, Download, Loader2, Info, Printer, X, ExternalLink } from "lucide-react";
 import PageHero from "@/components/ui/PageHero";
 import AdmissionCTASection from "@/components/home/AdmissionCTASection";
 import { SCHOOL_INFO } from "@/data/school";
@@ -153,7 +153,7 @@ function TCLookupForm() {
               </p>
             </div>
             <span className="hidden sm:inline-flex items-center gap-1 bg-[#FFC52E] text-[#242424] font-bold text-xs px-3 py-1 rounded-full uppercase tracking-wider">
-              <Sparkles className="w-3 h-3" /> Online Portal
+               Online Portal
             </span>
           </div>
         </div>

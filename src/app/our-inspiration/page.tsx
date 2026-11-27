@@ -1,6 +1,6 @@
 import React from "react";
 import Image from "next/image";
-import { Heart, Sparkles, Award } from "lucide-react";
+import { Heart,  Award } from "lucide-react";
 import PageHero from "@/components/ui/PageHero";
 import AdmissionCTASection from "@/components/home/AdmissionCTASection";
 import { generateSchoolMetadata } from "@/lib/seo";

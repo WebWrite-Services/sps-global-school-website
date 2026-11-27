@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { CheckCircle2, AlertCircle, Loader2, Sparkles, Send } from "lucide-react";
+import { CheckCircle2, AlertCircle, Loader2, Send } from "lucide-react";
 import { SCHOOL_INFO } from "@/data/school";
 
 interface AdmissionEnquiryFormProps {
@@ -20,7 +20,7 @@ export default function AdmissionEnquiryForm({
     email: "",
     city: "Jaswantnagar",
     grade: "NURSERY",
-    session: "2026-27",
+    session: "2027-28",
     message: ""
   });
 
@@ -101,7 +101,7 @@ export default function AdmissionEnquiryForm({
               email: "",
               city: "Jaswantnagar",
               grade: "NURSERY",
-              session: "2026-27",
+              session: "2027-28",
               message: ""
             });
           }}
@@ -123,8 +123,7 @@ export default function AdmissionEnquiryForm({
       <div className="mb-5 flex items-center justify-between gap-2 border-b border-gray-100 pb-3">
         <div>
           <div className="flex items-center gap-1.5 text-[11px] font-bold text-[#A50026] uppercase tracking-wider">
-            <Sparkles className="w-3.5 h-3.5 text-[#FFC52E]" />
-            Admissions Open 2026–27
+            Admissions Open 2027–28
           </div>
           <h3 className="text-base sm:text-lg font-extrabold text-[#242424] mt-0.5">
             Admission &amp; Counselling Enquiry

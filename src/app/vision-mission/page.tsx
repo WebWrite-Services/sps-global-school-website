@@ -1,6 +1,6 @@
 import React from "react";
 import Image from "next/image";
-import { Eye, Target, Compass, Heart, Shield, Sparkles } from "lucide-react";
+import { Eye, Target, Compass, Heart, Shield } from "lucide-react";
 import PageHero from "@/components/ui/PageHero";
 import AdmissionCTASection from "@/components/home/AdmissionCTASection";
 import { generateSchoolMetadata } from "@/lib/seo";
@@ -116,7 +116,6 @@ export default function VisionMissionPage() {
                   className="bg-white p-6 rounded-2xl border border-gray-200 shadow-xs hover:border-[#A50026] hover:shadow-md transition-all"
                 >
                   <div className="w-8 h-8 rounded-lg bg-[#FCE5E9] text-[#A50026] flex items-center justify-center font-bold text-xs mb-3">
-                    <Sparkles className="w-4 h-4 text-[#A50026]" />
                   </div>
                   <h4 className="font-extrabold text-sm sm:text-base text-[#242424] mb-2">
                     {val.title}

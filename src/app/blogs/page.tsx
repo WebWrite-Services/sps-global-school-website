@@ -6,6 +6,7 @@ import PageHero from "@/components/ui/PageHero";
 import AdmissionCTASection from "@/components/home/AdmissionCTASection";
 import { generateSchoolMetadata } from "@/lib/seo";
 import { createClient } from "@/lib/supabase/server";
+import { BLOG_POSTS } from "@/data/blogs";
 
 export const instant = false;
 
@@ -81,6 +82,16 @@ function categoryName(row: BlogRow): string {
 }
 
 async function getPublishedBlogs(): Promise<BlogCard[]> {
+  const staticCards: BlogCard[] = BLOG_POSTS.map((post) => ({
+    slug: post.slug,
+    title: post.title,
+    excerpt: shorten(post.excerpt, 220),
+    category: post.category,
+    date: post.date,
+    readTime: post.readTime,
+    image: post.featuredImage
+  }));
+
   try {
     const supabase = await createClient();
 
@@ -94,12 +105,12 @@ async function getPublishedBlogs(): Promise<BlogCard[]> {
 
     if (error) {
       console.error("[blogs] failed to load published posts:", error.message);
-      return [];
+      return staticCards;
     }
 
     const rows: BlogRow[] = data ?? [];
 
-    return rows.map((row) => ({
+    const dbCards: BlogCard[] = rows.map((row) => ({
       slug: row.slug,
       title: stripHtml(row.title) || "Untitled",
       excerpt: shorten(stripHtml(row.excerpt), 220),
@@ -108,9 +119,12 @@ async function getPublishedBlogs(): Promise<BlogCard[]> {
       readTime: estimateReadTime(row.content),
       image: row.featured_image_url?.trim() || null
     }));
+
+    const seenSlugs = new Set(dbCards.map((b) => b.slug));
+    return [...dbCards, ...staticCards.filter((b) => !seenSlugs.has(b.slug))];
   } catch (error) {
     console.error("[blogs] unexpected error while loading posts:", error);
-    return [];
+    return staticCards;
   }
 }
 
@@ -144,7 +158,7 @@ export default async function BlogsPage() {
 
             <div className="shrink-0 mb-6">
               <Link
-                href="/admission-form-2026-27"
+                href="/admission-form-2027-28"
                 className="inline-flex items-center gap-1.5 bg-[#A50026] hover:bg-[#85001F] text-white text-xs sm:text-sm font-bold px-5 py-2.5 rounded-full transition-colors"
               >
                 <span>Apply for Admission</span>

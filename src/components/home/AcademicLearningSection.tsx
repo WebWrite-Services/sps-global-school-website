@@ -85,10 +85,10 @@ export default function AcademicLearningSection() {
 
             <div className="pt-2 flex items-center gap-4">
               <Link
-                href="/admission-form-2026-27"
+                href="/admission-form-2027-28"
                 className="inline-flex items-center gap-2 bg-[#A50026] hover:bg-[#85001F] text-white text-xs sm:text-sm font-bold px-5 py-2.5 rounded-full transition-colors"
               >
-                <span>Enroll for Session 2026–27</span>
+                <span>Enroll for Session 2027–28</span>
                 <ArrowRight className="w-4 h-4 text-[#FFC52E]" />
               </Link>
               <Link

@@ -41,7 +41,7 @@ export const SCHOOL_INFO = {
   alternatePhones: ["+91 7895207777", "+91 7500720914"],
   email: "sps.globalschool@gmail.com",
   alternateEmail: "spsdcinfo@gmail.com",
-  currentSession: "2026-27",
+  currentSession: "2027-28",
   admissionClasses: "Play Group / Nursery to Classes IX & XI",
   establishedYear: 2012,
   parentTrust: "Shivpal Singh Mahavidyalaya & SPS Educational Group",
@@ -90,11 +90,11 @@ export const SCHOOL_STATS = [
 
 export const LEADERSHIP: Record<string, LeadershipProfile> = {
   director: {
-    name: "Shri Vishwanath Pratap Singh Yadav",
+    name: "Mr. Vishwanath Pratap Singh Yadav",
     role: "Director",
     designationSubtitle: "Director – SPS Global School",
     image: "/images/leadership/director-portrait.jpg",
-    alt: "Shri Vishwanath Pratap Singh Yadav, Director SPS Global School",
+    alt: "Mr. Vishwanath Pratap Singh Yadav, Director SPS Global School",
     shortQuote: "Our school is dedicated to providing a holistic education that fosters academic excellence, creativity, and character development.",
     fullMessage: [
       "Dear Parents and Students,",
@@ -104,11 +104,11 @@ export const LEADERSHIP: Record<string, LeadershipProfile> = {
     ]
   },
   manager: {
-    name: "Shri Ashutosh Yadav",
+    name: "Mr. Ashutosh Yadav",
     role: "Manager",
     designationSubtitle: "Manager – SPS Global School",
     image: "/images/leadership/manager-ashutosh-yadav.png",
-    alt: "Shri Ashutosh Yadav, Manager SPS Global School",
+    alt: "Mr. Ashutosh Yadav, Manager SPS Global School",
     shortQuote: "Our vision is to create a community of learners who are curious, creative, and confident in an inclusive environment.",
     fullMessage: [
       "Dear Parents and Well-wishers,",
@@ -118,11 +118,11 @@ export const LEADERSHIP: Record<string, LeadershipProfile> = {
     ]
   },
   principal: {
-    name: "Mr. Bhaskar Sharma",
+    name: "Dr. Bhaskar Sharma",
     role: "Principal",
     designationSubtitle: "Principal – SPS Global School",
     image: "/images/leadership/principal.png",
-    alt: "Mr. Bhaskar Sharma, Principal SPS Global School",
+    alt: "Dr. Bhaskar Sharma, Principal SPS Global School",
     shortQuote: "Every child is unique and has the potential to achieve greatness through dedicated mentoring and a love of learning.",
     fullMessage: [
       "Dear Parents and Students,",

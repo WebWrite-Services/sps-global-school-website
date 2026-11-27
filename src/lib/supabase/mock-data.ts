@@ -103,10 +103,10 @@ export const MOCK_BLOG_CATEGORIES = [
 export const MOCK_BLOGS = [
   {
     id: 'blog-1',
-    title: 'Admissions Open for Session 2026-27: Key Details & Process',
+    title: 'Admissions Open for Session 2027-28: Key Details & Process',
     slug: 'admissions-open-session-2026-27',
     excerpt: 'Everything parents need to know about criteria, dates, and documentation.',
-    content: '<p>Admissions are now open for Nursery to Class 12 for the academic session 2026-27.</p>',
+    content: '<p>Admissions are now open for Nursery to Class 12 for the academic session 2027-28.</p>',
     cover_image_url: '/images/students/sps-students-hero.png',
     status: 'published',
     views_count: 1420,
@@ -148,10 +148,10 @@ export const MOCK_BLOGS = [
 export const MOCK_BANNERS = [
   {
     id: 'ban-1',
-    title: 'Admissions Open 2026-27',
+    title: 'Admissions Open 2027-28',
     subtitle: 'Nurturing Global Minds with Indian Values',
     cta_text: 'Apply Online',
-    cta_url: '/admission-form-2026-27',
+    cta_url: '/admission-form-2027-28',
     background_image_url: '/images/students/sps-students-hero.png',
     is_active: true,
     display_order: 1,
@@ -274,7 +274,7 @@ export const MOCK_PAGES = [
     id: 'p-2',
     title: 'Fee Structure',
     slug: 'fee-structure',
-    heading: 'Transparent Fee Schedule 2026-27',
+    heading: 'Transparent Fee Schedule 2027-28',
     introduction: 'Affordable quality education with clear, honest fee structures.',
     meta_title: 'Fee Structure | SPS Global School',
     meta_description: 'Detailed fee structure for all classes at SPS Global School.',
@@ -323,7 +323,7 @@ export const MOCK_MEDIA = [
 
 export const MOCK_AUDIT_LOGS = [
   { id: 'a-1', action: 'Admin Logged In', entity_type: 'auth', created_at: '2026-04-10T14:30:00Z' },
-  { id: 'a-2', action: 'Blog Published: Admissions Open 2026-27', entity_type: 'blog', created_at: '2026-04-09T11:00:00Z' },
+  { id: 'a-2', action: 'Blog Published: Admissions Open 2027-28', entity_type: 'blog', created_at: '2026-04-09T11:00:00Z' },
   { id: 'a-3', action: 'Gallery Updated: Main Campus Photo', entity_type: 'gallery', created_at: '2026-04-08T09:30:00Z' },
   { id: 'a-4', action: 'New Admission Enquiry: Aarav Sharma', entity_type: 'admission', created_at: '2026-04-07T16:20:00Z' },
 ]

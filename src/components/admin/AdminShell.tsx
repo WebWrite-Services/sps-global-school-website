@@ -6,7 +6,7 @@ import { usePathname, useRouter } from 'next/navigation'
 import Image from 'next/image'
 import {
   LayoutDashboard, Images, FileText, File, LayoutTemplate,
-  UserCheck, MessageSquare, Globe, Library, Users, Settings,
+  UserCheck, Briefcase, MessageSquare, Globe, Library, Users, Settings,
   LogOut, ChevronLeft, Menu, X, Bell, Search, ChevronDown,
   Image as ImageIcon
 } from 'lucide-react'
@@ -20,6 +20,7 @@ const NAV_ITEMS = [
   { href: '/admin/tc', label: 'TC Documents', icon: File },
   { href: '/admin/banners', label: 'Banners', icon: LayoutTemplate },
   { href: '/admin/admissions', label: 'Admission Enquiries', icon: UserCheck },
+  { href: '/admin/careers', label: 'Career Applications', icon: Briefcase },
   { href: '/admin/contact-messages', label: 'Contact Messages', icon: MessageSquare },
   { href: '/admin/pages', label: 'Website Pages', icon: Globe },
   { href: '/admin/media', label: 'Media Library', icon: Library },

@@ -1,6 +1,6 @@
 import React from "react";
 import Image from "next/image";
-import { BookOpen, Sparkles, CheckCircle2, Monitor, Users, Lightbulb } from "lucide-react";
+import { BookOpen,  CheckCircle2, Monitor, Users, Lightbulb } from "lucide-react";
 import PageHero from "@/components/ui/PageHero";
 import AdmissionCTASection from "@/components/home/AdmissionCTASection";
 import { generateSchoolMetadata } from "@/lib/seo";

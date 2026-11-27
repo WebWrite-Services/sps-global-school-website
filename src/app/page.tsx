@@ -1,18 +1,28 @@
 import React from "react";
+import dynamic from "next/dynamic";
 import HeroBanner from "@/components/home/HeroBanner";
 import SchoolHighlights from "@/components/home/SchoolHighlights";
 import AdmissionStepsSection from "@/components/home/AdmissionStepsSection";
 import ChampionsBannerSection from "@/components/home/ChampionsBannerSection";
 import IntroductionSection from "@/components/home/IntroductionSection";
 import InfrastructureGrid from "@/components/home/InfrastructureGrid";
-import AdmissionFeesGlanceSection from "@/components/home/AdmissionFeesGlanceSection";
 import ShaperMethodologySection from "@/components/home/ShaperMethodologySection";
-import TestimonialsSection from "@/components/home/TestimonialsSection";
-import AdmissionFAQSection from "@/components/home/AdmissionFAQSection";
 import AdmissionCTASection from "@/components/home/AdmissionCTASection";
-import ContactMapSection from "@/components/home/ContactMapSection";
 import AdmissionEnquiryForm from "@/components/forms/AdmissionEnquiryForm";
 import { createClient } from "@/lib/supabase/server";
+
+const AdmissionFeesGlanceSection = dynamic(
+  () => import("@/components/home/AdmissionFeesGlanceSection")
+);
+const TestimonialsSection = dynamic(
+  () => import("@/components/home/TestimonialsSection")
+);
+const AdmissionFAQSection = dynamic(
+  () => import("@/components/home/AdmissionFAQSection")
+);
+const ContactMapSection = dynamic(
+  () => import("@/components/home/ContactMapSection")
+);
 
 export const instant = false;
 

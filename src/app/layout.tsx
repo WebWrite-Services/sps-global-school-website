@@ -4,6 +4,7 @@ import "./globals.css";
 import AnnouncementBar from "@/components/layout/AnnouncementBar";
 import SiteHeader from "@/components/layout/SiteHeader";
 import SiteFooter from "@/components/layout/SiteFooter";
+import AdmissionPopup from "@/components/layout/AdmissionPopup";
 import { generateSchoolMetadata, generateSchoolJsonLd } from "@/lib/seo";
 
 const manrope = Manrope({
@@ -23,7 +24,7 @@ const inter = Inter({
 export const metadata: Metadata = generateSchoolMetadata({
   title: "SPS Global School, Jaswantnagar, Etawah | Official Website",
   description:
-    "Explore SPS Global School, Jaswantnagar, Etawah. Discover our CBSE curriculum, modern smart classrooms, science & computer labs, sports facilities, and admission enquiries for Session 2026–27."
+    "Explore SPS Global School, Jaswantnagar, Etawah. Discover our CBSE curriculum, modern smart classrooms, science & computer labs, sports facilities, and admission enquiries for Session 2027–28."
 });
 
 export default function RootLayout({
@@ -44,6 +45,7 @@ export default function RootLayout({
         <link rel="apple-touch-icon" href="/images/branding/sps-logo.png" />
       </head>
       <body suppressHydrationWarning className="min-h-full flex flex-col antialiased bg-white text-[#242424]">
+        <AdmissionPopup />
         <AnnouncementBar />
         <SiteHeader />
         <main className="flex-1">{children}</main>

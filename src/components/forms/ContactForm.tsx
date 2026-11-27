@@ -184,7 +184,7 @@ export default function ContactForm() {
             className="w-full px-3 py-2 text-xs sm:text-sm rounded-xl border border-gray-200 focus:border-[#A50026] outline-hidden bg-white text-[#242424]"
           >
             <option value="General Information">General Information</option>
-            <option value="Admission Enquiry">Admission Enquiry (2026–27)</option>
+            <option value="Admission Enquiry">Admission Enquiry (2027–28)</option>
             <option value="Fee Structure Query">Fee Structure Query</option>
             <option value="Transfer Certificate (TC)">Transfer Certificate (TC)</option>
             <option value="Transport Route Enquiry">Transport Route Enquiry</option>

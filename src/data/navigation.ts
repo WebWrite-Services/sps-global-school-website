@@ -18,8 +18,8 @@ export const MAIN_NAV: NavItem[] = [
       { label: "About Us", href: "/about-us", description: "Learn about our heritage, philosophy, and learning ethos" },
       { label: "Vision & Mission", href: "/vision-mission", description: "Our roadmap for value-based futuristic education" },
       { label: "Administrators", href: "/administrators", description: "Leadership steering our institutional vision" },
-      { label: "Director's Message", href: "/directors-message", description: "Address by Shri Vishwanath Pratap Singh Yadav" },
-      { label: "Manager's Message", href: "/managers-message", description: "Guidance from Shri Ashutosh Yadav" },
+      { label: "Director's Message", href: "/directors-message", description: "Address by Mr. Vishwanath Pratap Singh Yadav" },
+      { label: "Manager's Message", href: "/managers-message", description: "Guidance from Mr. Ashutosh Yadav" },
       { label: "Principal's Message", href: "/principals-message", description: "Welcome address on academic rigor and values" }
     ]
   },
@@ -27,7 +27,7 @@ export const MAIN_NAV: NavItem[] = [
     label: "Information",
     href: "/fee-structure",
     children: [
-      { label: "Fee Structure", href: "/fee-structure", description: "Session 2026-27 class-wise fee schedules & concessions" },
+      { label: "Fee Structure", href: "/fee-structure", description: "Session 2027-28 class-wise fee schedules & concessions" },
       { label: "Student Responsibility", href: "/student-responsibility", description: "Code of conduct, discipline, and student ethics" },
       { label: "School Timing", href: "/school-timing", description: "Daily bell schedules for winter & summer sessions" },
       { label: "School Assembly", href: "/school-assembly", description: "Morning prayer, thought, news & moral discourse" },
@@ -95,7 +95,7 @@ export const FOOTER_COLUMNS = [
   {
     title: "Admissions & Support",
     links: [
-      { label: "Admission Form 2026-27", href: "/admission-form-2026-27" },
+      { label: "Admission Form 2027-28", href: "/admission-form-2027-28" },
       { label: "Admission Enquiry", href: "/contact-us" },
       { label: "Academic Calendar", href: "/documents/academic-calendar.pdf" },
       { label: "Career Opportunities", href: "/career" },

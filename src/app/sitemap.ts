@@ -26,7 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/labs",
     "/public-disclosure",
     "/contact-us",
-    "/admission-form-2026-27",
+    "/admission-form-2027-28",
     "/transfer-certificate",
     "/gallery",
     "/blogs",

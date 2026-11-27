@@ -33,7 +33,7 @@ export default function SiteFooter() {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
-  const whatsappUrl = `https://api.whatsapp.com/send?phone=${SCHOOL_INFO.primaryPhone.replace(/\D/g, "")}&text=Hello%2C+I+am+interested+in+admission+at+SPS+Global+School+for+Session+2026-27.+Please+guide+me.`;
+  const whatsappUrl = `https://api.whatsapp.com/send?phone=${SCHOOL_INFO.primaryPhone.replace(/\D/g, "")}&text=Hello%2C+I+am+interested+in+admission+at+SPS+Global+School+for+Session+2027-28.+Please+guide+me.`;
 
   return (
     <>
@@ -66,7 +66,7 @@ export default function SiteFooter() {
               </span>
               <span className="flex items-center gap-1.5">
                 <CheckCircle2 className="w-4 h-4 text-[#FFC52E]" />
-                Session 2026–27 Open
+                Session 2027–28 Open
               </span>
             </div>
           </div>
@@ -174,10 +174,10 @@ export default function SiteFooter() {
 
                 <div className="pt-2">
                   <Link
-                    href="/admission-form-2026-27"
+                    href="/admission-form-2027-28"
                     className="w-full inline-flex items-center justify-center gap-2 bg-[#A50026] hover:bg-[#85001F] text-white font-bold py-2.5 px-3 rounded-lg text-sm transition-colors shadow-sm"
                   >
-                    <span>Admission Form 2026–27</span>
+                    <span>Admission Form 2027–28</span>
                     <ExternalLink className="w-3 h-3 text-[#FFC52E]" />
                   </Link>
                 </div>
@@ -254,7 +254,7 @@ export default function SiteFooter() {
               <div className="bg-[#ECE5DD] p-4">
                 <div className="bg-white rounded-xl rounded-tl-none p-3 shadow-xs max-w-[85%]">
                   <p className="text-sm text-gray-800 leading-snug">
-                    👋 Hello! Interested in admissions at SPS Global School for 2026–27?
+                    👋 Hello! Interested in admissions at SPS Global School for 2027–28?
                   </p>
                   <p className="text-xs text-gray-500 mt-1.5">Chat with us on WhatsApp</p>
                 </div>
